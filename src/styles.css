@@ -1,0 +1,101 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-ey-yellow: var(--ey-yellow);
+  --color-ey-yellow-soft: var(--ey-yellow-soft);
+  --color-ey-charcoal: var(--ey-charcoal);
+  --color-ey-charcoal-2: var(--ey-charcoal-2);
+  --color-ey-grey: var(--ey-grey);
+  --color-validated: var(--validated);
+  --color-validated-foreground: var(--validated-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* EY brand */
+  --ey-yellow: oklch(0.92 0.19 96);          /* #FFE600 */
+  --ey-yellow-soft: oklch(0.97 0.09 96);
+  --ey-charcoal: oklch(0.26 0.01 275);       /* #2E2E38 */
+  --ey-charcoal-2: oklch(0.35 0.01 275);
+  --ey-grey: oklch(0.96 0 0);                /* #F5F5F5 */
+  --validated: oklch(0.52 0.13 155);         /* deep green */
+  --validated-foreground: oklch(0.99 0 0);
+
+  --background: oklch(0.98 0 0);
+  --foreground: var(--ey-charcoal);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--ey-charcoal);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--ey-charcoal);
+  --primary: var(--ey-charcoal);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.95 0 0);
+  --secondary-foreground: var(--ey-charcoal);
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.5 0.01 275);
+  --accent: var(--ey-yellow);
+  --accent-foreground: var(--ey-charcoal);
+  --destructive: oklch(0.6 0.22 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.9 0.005 275);
+  --input: oklch(0.9 0.005 275);
+  --ring: var(--ey-charcoal);
+  --sidebar: oklch(0.99 0 0);
+  --sidebar-foreground: var(--ey-charcoal);
+  --sidebar-primary: var(--ey-charcoal);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: var(--ey-yellow);
+  --sidebar-accent-foreground: var(--ey-charcoal);
+  --sidebar-border: oklch(0.9 0.005 275);
+  --sidebar-ring: var(--ey-charcoal);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
